@@ -6,7 +6,7 @@ from pathlib import Path
 backend_dir = Path(__file__).parent.parent
 sys.path.insert(0, str(backend_dir))
 
-from app.main import app
+from app.main import app as fastapi_app
 
-# Export the FastAPI app for Vercel
-handler = app
+# Export the FastAPI app for Vercel (must be named 'app')
+app = fastapi_app
