@@ -1,0 +1,18 @@
+# Ignore all non-Python files that might trigger Node.js detection
+node_modules
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.npm
+.yarn
+.pnpm
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.env
+.env.local
+.venv
+venv
+*.log
